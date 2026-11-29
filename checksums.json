@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "files": {
+    "assets/guju_single_house.collision.glb": {
+      "bytes": 2929080,
+      "sha256": "ca0e7506137b1ce2bfc49b50dadb0ecb75c9ae50b742f50ffc57ce1859db4130"
+    },
+    "assets/guju_single_house_candidate.ply": {
+      "bytes": 41680411,
+      "sha256": "fa7c71e667a426bad8c10b15b1c47062f20def29784cb76a51c0cc60700a6cac"
+    },
+    "scenes/guju_single_house.json": {
+      "bytes": 917,
+      "sha256": "2738bbabc4b71a7c22f65019adcd38a2e694bc787f499e295ab8bdbfa1b23e24"
+    },
+    "previews/house_orbit.jpg": {
+      "bytes": 266045,
+      "sha256": "cff2fafcf6a9e743305c9a0b9a58fa6440a555984a19a394b10b6c34f282e83d"
+    },
+    "previews/initial_view.jpg": {
+      "bytes": 166484,
+      "sha256": "c2f1a7cb148f93453cd320ea745d569188ffd707e33d5411050d503a2ac265d2"
+    },
+    "previews/single_house_comparison.jpg": {
+      "bytes": 131347,
+      "sha256": "977c84610cfdc9141de9b6db610f3b6f1e924142c954dba12e22a220a65b5816"
+    },
+    "metadata/extraction.json": {
+      "bytes": 8349,
+      "sha256": "3308c50cb1429480ec08bb9e10506ee7c11144794ebba10c5d65db1376eeb893"
+    },
+    "metadata/runtime_validation.json": {
+      "bytes": 35740,
+      "sha256": "3d6fde363d4ad981589f04a22a3c57423db908faabdf0620a120df4aef2587d4"
+    }
+  }
+}

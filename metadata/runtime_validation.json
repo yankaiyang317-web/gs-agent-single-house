@@ -1,0 +1,1352 @@
+{
+  "scene": "guju_single_house",
+  "selected_radius": 14.0,
+  "initial_pose": {
+    "position": [
+      15.0,
+      -45.0,
+      13.0
+    ],
+    "quaternion_wxyz": [
+      0.0,
+      -0.0,
+      0.9993644730104065,
+      0.03564617910285057
+    ]
+  },
+  "initial_body_free": true,
+  "approach_probe": {
+    "requested": 14.035668847618199,
+    "free_distance": 7.819999999999921,
+    "blocked_before_center": true
+  },
+  "orbit_audits": [
+    {
+      "radius": 14.0,
+      "positions": 72,
+      "free": 72,
+      "blocked_angles": [],
+      "passable_edges": 72,
+      "edges": [
+        {
+          "index": 0,
+          "requested": 1.221342846229408,
+          "free_distance": 1.221342846229408,
+          "passable": true
+        },
+        {
+          "index": 1,
+          "requested": 1.221342846229408,
+          "free_distance": 1.221342846229408,
+          "passable": true
+        },
+        {
+          "index": 2,
+          "requested": 1.2213428462294078,
+          "free_distance": 1.2213428462294078,
+          "passable": true
+        },
+        {
+          "index": 3,
+          "requested": 1.2213428462294078,
+          "free_distance": 1.2213428462294078,
+          "passable": true
+        },
+        {
+          "index": 4,
+          "requested": 1.2213428462294091,
+          "free_distance": 1.2213428462294091,
+          "passable": true
+        },
+        {
+          "index": 5,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 6,
+          "requested": 1.2213428462294091,
+          "free_distance": 1.2213428462294091,
+          "passable": true
+        },
+        {
+          "index": 7,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 8,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 9,
+          "requested": 1.221342846229412,
+          "free_distance": 1.221342846229412,
+          "passable": true
+        },
+        {
+          "index": 10,
+          "requested": 1.2213428462294056,
+          "free_distance": 1.2213428462294056,
+          "passable": true
+        },
+        {
+          "index": 11,
+          "requested": 1.221342846229409,
+          "free_distance": 1.221342846229409,
+          "passable": true
+        },
+        {
+          "index": 12,
+          "requested": 1.2213428462294083,
+          "free_distance": 1.2213428462294083,
+          "passable": true
+        },
+        {
+          "index": 13,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 14,
+          "requested": 1.2213428462294078,
+          "free_distance": 1.2213428462294078,
+          "passable": true
+        },
+        {
+          "index": 15,
+          "requested": 1.2213428462294096,
+          "free_distance": 1.2213428462294096,
+          "passable": true
+        },
+        {
+          "index": 16,
+          "requested": 1.2213428462294085,
+          "free_distance": 1.2213428462294085,
+          "passable": true
+        },
+        {
+          "index": 17,
+          "requested": 1.2213428462294074,
+          "free_distance": 1.2213428462294074,
+          "passable": true
+        },
+        {
+          "index": 18,
+          "requested": 1.2213428462294094,
+          "free_distance": 1.2213428462294094,
+          "passable": true
+        },
+        {
+          "index": 19,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 20,
+          "requested": 1.2213428462294096,
+          "free_distance": 1.2213428462294096,
+          "passable": true
+        },
+        {
+          "index": 21,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 22,
+          "requested": 1.2213428462294076,
+          "free_distance": 1.2213428462294076,
+          "passable": true
+        },
+        {
+          "index": 23,
+          "requested": 1.2213428462294051,
+          "free_distance": 1.2213428462294051,
+          "passable": true
+        },
+        {
+          "index": 24,
+          "requested": 1.2213428462294138,
+          "free_distance": 1.2213428462294138,
+          "passable": true
+        },
+        {
+          "index": 25,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 26,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 27,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 28,
+          "requested": 1.2213428462294134,
+          "free_distance": 1.2213428462294134,
+          "passable": true
+        },
+        {
+          "index": 29,
+          "requested": 1.2213428462294065,
+          "free_distance": 1.2213428462294065,
+          "passable": true
+        },
+        {
+          "index": 30,
+          "requested": 1.221342846229405,
+          "free_distance": 1.221342846229405,
+          "passable": true
+        },
+        {
+          "index": 31,
+          "requested": 1.2213428462294074,
+          "free_distance": 1.2213428462294074,
+          "passable": true
+        },
+        {
+          "index": 32,
+          "requested": 1.2213428462294065,
+          "free_distance": 1.2213428462294065,
+          "passable": true
+        },
+        {
+          "index": 33,
+          "requested": 1.2213428462294125,
+          "free_distance": 1.2213428462294125,
+          "passable": true
+        },
+        {
+          "index": 34,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 35,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 36,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 37,
+          "requested": 1.221342846229413,
+          "free_distance": 1.221342846229413,
+          "passable": true
+        },
+        {
+          "index": 38,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 39,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 40,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 41,
+          "requested": 1.2213428462294122,
+          "free_distance": 1.2213428462294122,
+          "passable": true
+        },
+        {
+          "index": 42,
+          "requested": 1.2213428462294074,
+          "free_distance": 1.2213428462294074,
+          "passable": true
+        },
+        {
+          "index": 43,
+          "requested": 1.2213428462294056,
+          "free_distance": 1.2213428462294056,
+          "passable": true
+        },
+        {
+          "index": 44,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 45,
+          "requested": 1.221342846229408,
+          "free_distance": 1.221342846229408,
+          "passable": true
+        },
+        {
+          "index": 46,
+          "requested": 1.2213428462294045,
+          "free_distance": 1.2213428462294045,
+          "passable": true
+        },
+        {
+          "index": 47,
+          "requested": 1.2213428462294065,
+          "free_distance": 1.2213428462294065,
+          "passable": true
+        },
+        {
+          "index": 48,
+          "requested": 1.2213428462294194,
+          "free_distance": 1.2213428462294194,
+          "passable": true
+        },
+        {
+          "index": 49,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 50,
+          "requested": 1.2213428462294078,
+          "free_distance": 1.2213428462294078,
+          "passable": true
+        },
+        {
+          "index": 51,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 52,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 53,
+          "requested": 1.2213428462294074,
+          "free_distance": 1.2213428462294074,
+          "passable": true
+        },
+        {
+          "index": 54,
+          "requested": 1.2213428462294058,
+          "free_distance": 1.2213428462294058,
+          "passable": true
+        },
+        {
+          "index": 55,
+          "requested": 1.2213428462294083,
+          "free_distance": 1.2213428462294083,
+          "passable": true
+        },
+        {
+          "index": 56,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 57,
+          "requested": 1.2213428462294185,
+          "free_distance": 1.2213428462294185,
+          "passable": true
+        },
+        {
+          "index": 58,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 59,
+          "requested": 1.2213428462294051,
+          "free_distance": 1.2213428462294051,
+          "passable": true
+        },
+        {
+          "index": 60,
+          "requested": 1.2213428462294058,
+          "free_distance": 1.2213428462294058,
+          "passable": true
+        },
+        {
+          "index": 61,
+          "requested": 1.2213428462294074,
+          "free_distance": 1.2213428462294074,
+          "passable": true
+        },
+        {
+          "index": 62,
+          "requested": 1.221342846229408,
+          "free_distance": 1.221342846229408,
+          "passable": true
+        },
+        {
+          "index": 63,
+          "requested": 1.2213428462294056,
+          "free_distance": 1.2213428462294056,
+          "passable": true
+        },
+        {
+          "index": 64,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 65,
+          "requested": 1.221342846229407,
+          "free_distance": 1.221342846229407,
+          "passable": true
+        },
+        {
+          "index": 66,
+          "requested": 1.2213428462294194,
+          "free_distance": 1.2213428462294194,
+          "passable": true
+        },
+        {
+          "index": 67,
+          "requested": 1.2213428462294054,
+          "free_distance": 1.2213428462294054,
+          "passable": true
+        },
+        {
+          "index": 68,
+          "requested": 1.2213428462294078,
+          "free_distance": 1.2213428462294078,
+          "passable": true
+        },
+        {
+          "index": 69,
+          "requested": 1.221342846229406,
+          "free_distance": 1.221342846229406,
+          "passable": true
+        },
+        {
+          "index": 70,
+          "requested": 1.2213428462294067,
+          "free_distance": 1.2213428462294067,
+          "passable": true
+        },
+        {
+          "index": 71,
+          "requested": 1.2213428462294103,
+          "free_distance": 1.2213428462294103,
+          "passable": true
+        }
+      ]
+    },
+    {
+      "radius": 16.0,
+      "positions": 72,
+      "free": 72,
+      "blocked_angles": [],
+      "passable_edges": 72,
+      "edges": [
+        {
+          "index": 0,
+          "requested": 1.3958203956907518,
+          "free_distance": 1.3958203956907518,
+          "passable": true
+        },
+        {
+          "index": 1,
+          "requested": 1.3958203956907518,
+          "free_distance": 1.3958203956907518,
+          "passable": true
+        },
+        {
+          "index": 2,
+          "requested": 1.3958203956907524,
+          "free_distance": 1.3958203956907524,
+          "passable": true
+        },
+        {
+          "index": 3,
+          "requested": 1.3958203956907516,
+          "free_distance": 1.3958203956907516,
+          "passable": true
+        },
+        {
+          "index": 4,
+          "requested": 1.395820395690752,
+          "free_distance": 1.395820395690752,
+          "passable": true
+        },
+        {
+          "index": 5,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 6,
+          "requested": 1.3958203956907527,
+          "free_distance": 1.3958203956907527,
+          "passable": true
+        },
+        {
+          "index": 7,
+          "requested": 1.395820395690754,
+          "free_distance": 1.395820395690754,
+          "passable": true
+        },
+        {
+          "index": 8,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 9,
+          "requested": 1.3958203956907527,
+          "free_distance": 1.3958203956907527,
+          "passable": true
+        },
+        {
+          "index": 10,
+          "requested": 1.395820395690752,
+          "free_distance": 1.395820395690752,
+          "passable": true
+        },
+        {
+          "index": 11,
+          "requested": 1.395820395690751,
+          "free_distance": 1.395820395690751,
+          "passable": true
+        },
+        {
+          "index": 12,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 13,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 14,
+          "requested": 1.3958203956907551,
+          "free_distance": 1.3958203956907551,
+          "passable": true
+        },
+        {
+          "index": 15,
+          "requested": 1.3958203956907487,
+          "free_distance": 1.3958203956907487,
+          "passable": true
+        },
+        {
+          "index": 16,
+          "requested": 1.3958203956907556,
+          "free_distance": 1.3958203956907556,
+          "passable": true
+        },
+        {
+          "index": 17,
+          "requested": 1.3958203956907496,
+          "free_distance": 1.3958203956907496,
+          "passable": true
+        },
+        {
+          "index": 18,
+          "requested": 1.395820395690755,
+          "free_distance": 1.395820395690755,
+          "passable": true
+        },
+        {
+          "index": 19,
+          "requested": 1.3958203956907502,
+          "free_distance": 1.3958203956907502,
+          "passable": true
+        },
+        {
+          "index": 20,
+          "requested": 1.3958203956907538,
+          "free_distance": 1.3958203956907538,
+          "passable": true
+        },
+        {
+          "index": 21,
+          "requested": 1.3958203956907496,
+          "free_distance": 1.3958203956907496,
+          "passable": true
+        },
+        {
+          "index": 22,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 23,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 24,
+          "requested": 1.3958203956907573,
+          "free_distance": 1.3958203956907573,
+          "passable": true
+        },
+        {
+          "index": 25,
+          "requested": 1.395820395690751,
+          "free_distance": 1.395820395690751,
+          "passable": true
+        },
+        {
+          "index": 26,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 27,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 28,
+          "requested": 1.3958203956907582,
+          "free_distance": 1.3958203956907582,
+          "passable": true
+        },
+        {
+          "index": 29,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 30,
+          "requested": 1.3958203956907498,
+          "free_distance": 1.3958203956907498,
+          "passable": true
+        },
+        {
+          "index": 31,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 32,
+          "requested": 1.3958203956907502,
+          "free_distance": 1.3958203956907502,
+          "passable": true
+        },
+        {
+          "index": 33,
+          "requested": 1.3958203956907573,
+          "free_distance": 1.3958203956907573,
+          "passable": true
+        },
+        {
+          "index": 34,
+          "requested": 1.3958203956907507,
+          "free_distance": 1.3958203956907507,
+          "passable": true
+        },
+        {
+          "index": 35,
+          "requested": 1.3958203956907502,
+          "free_distance": 1.3958203956907502,
+          "passable": true
+        },
+        {
+          "index": 36,
+          "requested": 1.3958203956907502,
+          "free_distance": 1.3958203956907502,
+          "passable": true
+        },
+        {
+          "index": 37,
+          "requested": 1.3958203956907576,
+          "free_distance": 1.3958203956907576,
+          "passable": true
+        },
+        {
+          "index": 38,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 39,
+          "requested": 1.3958203956907502,
+          "free_distance": 1.3958203956907502,
+          "passable": true
+        },
+        {
+          "index": 40,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 41,
+          "requested": 1.3958203956907569,
+          "free_distance": 1.3958203956907569,
+          "passable": true
+        },
+        {
+          "index": 42,
+          "requested": 1.395820395690751,
+          "free_distance": 1.395820395690751,
+          "passable": true
+        },
+        {
+          "index": 43,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 44,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 45,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 46,
+          "requested": 1.3958203956907496,
+          "free_distance": 1.3958203956907496,
+          "passable": true
+        },
+        {
+          "index": 47,
+          "requested": 1.3958203956907493,
+          "free_distance": 1.3958203956907493,
+          "passable": true
+        },
+        {
+          "index": 48,
+          "requested": 1.3958203956907649,
+          "free_distance": 1.3958203956907649,
+          "passable": true
+        },
+        {
+          "index": 49,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 50,
+          "requested": 1.3958203956907507,
+          "free_distance": 1.3958203956907507,
+          "passable": true
+        },
+        {
+          "index": 51,
+          "requested": 1.3958203956907511,
+          "free_distance": 1.3958203956907511,
+          "passable": true
+        },
+        {
+          "index": 52,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 53,
+          "requested": 1.3958203956907496,
+          "free_distance": 1.3958203956907496,
+          "passable": true
+        },
+        {
+          "index": 54,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 55,
+          "requested": 1.3958203956907518,
+          "free_distance": 1.3958203956907518,
+          "passable": true
+        },
+        {
+          "index": 56,
+          "requested": 1.3958203956907487,
+          "free_distance": 1.3958203956907487,
+          "passable": true
+        },
+        {
+          "index": 57,
+          "requested": 1.3958203956907618,
+          "free_distance": 1.3958203956907618,
+          "passable": true
+        },
+        {
+          "index": 58,
+          "requested": 1.3958203956907544,
+          "free_distance": 1.3958203956907544,
+          "passable": true
+        },
+        {
+          "index": 59,
+          "requested": 1.3958203956907482,
+          "free_distance": 1.3958203956907482,
+          "passable": true
+        },
+        {
+          "index": 60,
+          "requested": 1.395820395690751,
+          "free_distance": 1.395820395690751,
+          "passable": true
+        },
+        {
+          "index": 61,
+          "requested": 1.395820395690751,
+          "free_distance": 1.395820395690751,
+          "passable": true
+        },
+        {
+          "index": 62,
+          "requested": 1.3958203956907513,
+          "free_distance": 1.3958203956907513,
+          "passable": true
+        },
+        {
+          "index": 63,
+          "requested": 1.39582039569075,
+          "free_distance": 1.39582039569075,
+          "passable": true
+        },
+        {
+          "index": 64,
+          "requested": 1.3958203956907484,
+          "free_distance": 1.3958203956907484,
+          "passable": true
+        },
+        {
+          "index": 65,
+          "requested": 1.3958203956907518,
+          "free_distance": 1.3958203956907518,
+          "passable": true
+        },
+        {
+          "index": 66,
+          "requested": 1.395820395690764,
+          "free_distance": 1.395820395690764,
+          "passable": true
+        },
+        {
+          "index": 67,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 68,
+          "requested": 1.3958203956907507,
+          "free_distance": 1.3958203956907507,
+          "passable": true
+        },
+        {
+          "index": 69,
+          "requested": 1.3958203956907507,
+          "free_distance": 1.3958203956907507,
+          "passable": true
+        },
+        {
+          "index": 70,
+          "requested": 1.3958203956907504,
+          "free_distance": 1.3958203956907504,
+          "passable": true
+        },
+        {
+          "index": 71,
+          "requested": 1.395820395690754,
+          "free_distance": 1.395820395690754,
+          "passable": true
+        }
+      ]
+    },
+    {
+      "radius": 19.0,
+      "positions": 72,
+      "free": 72,
+      "blocked_angles": [],
+      "passable_edges": 72,
+      "edges": [
+        {
+          "index": 0,
+          "requested": 1.657536719882768,
+          "free_distance": 1.657536719882768,
+          "passable": true
+        },
+        {
+          "index": 1,
+          "requested": 1.657536719882768,
+          "free_distance": 1.657536719882768,
+          "passable": true
+        },
+        {
+          "index": 2,
+          "requested": 1.6575367198827682,
+          "free_distance": 1.6575367198827682,
+          "passable": true
+        },
+        {
+          "index": 3,
+          "requested": 1.6575367198827682,
+          "free_distance": 1.6575367198827682,
+          "passable": true
+        },
+        {
+          "index": 4,
+          "requested": 1.6575367198827693,
+          "free_distance": 1.6575367198827693,
+          "passable": true
+        },
+        {
+          "index": 5,
+          "requested": 1.6575367198827633,
+          "free_distance": 1.6575367198827633,
+          "passable": true
+        },
+        {
+          "index": 6,
+          "requested": 1.6575367198827695,
+          "free_distance": 1.6575367198827695,
+          "passable": true
+        },
+        {
+          "index": 7,
+          "requested": 1.6575367198827675,
+          "free_distance": 1.6575367198827675,
+          "passable": true
+        },
+        {
+          "index": 8,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 9,
+          "requested": 1.6575367198827706,
+          "free_distance": 1.6575367198827706,
+          "passable": true
+        },
+        {
+          "index": 10,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 11,
+          "requested": 1.6575367198827693,
+          "free_distance": 1.6575367198827693,
+          "passable": true
+        },
+        {
+          "index": 12,
+          "requested": 1.6575367198827697,
+          "free_distance": 1.6575367198827697,
+          "passable": true
+        },
+        {
+          "index": 13,
+          "requested": 1.6575367198827653,
+          "free_distance": 1.6575367198827653,
+          "passable": true
+        },
+        {
+          "index": 14,
+          "requested": 1.6575367198827682,
+          "free_distance": 1.6575367198827682,
+          "passable": true
+        },
+        {
+          "index": 15,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 16,
+          "requested": 1.6575367198827706,
+          "free_distance": 1.6575367198827706,
+          "passable": true
+        },
+        {
+          "index": 17,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 18,
+          "requested": 1.6575367198827708,
+          "free_distance": 1.6575367198827708,
+          "passable": true
+        },
+        {
+          "index": 19,
+          "requested": 1.6575367198827653,
+          "free_distance": 1.6575367198827653,
+          "passable": true
+        },
+        {
+          "index": 20,
+          "requested": 1.6575367198827702,
+          "free_distance": 1.6575367198827702,
+          "passable": true
+        },
+        {
+          "index": 21,
+          "requested": 1.6575367198827673,
+          "free_distance": 1.6575367198827673,
+          "passable": true
+        },
+        {
+          "index": 22,
+          "requested": 1.6575367198827653,
+          "free_distance": 1.6575367198827653,
+          "passable": true
+        },
+        {
+          "index": 23,
+          "requested": 1.6575367198827666,
+          "free_distance": 1.6575367198827666,
+          "passable": true
+        },
+        {
+          "index": 24,
+          "requested": 1.657536719882775,
+          "free_distance": 1.657536719882775,
+          "passable": true
+        },
+        {
+          "index": 25,
+          "requested": 1.657536719882765,
+          "free_distance": 1.657536719882765,
+          "passable": true
+        },
+        {
+          "index": 26,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 27,
+          "requested": 1.6575367198827644,
+          "free_distance": 1.6575367198827644,
+          "passable": true
+        },
+        {
+          "index": 28,
+          "requested": 1.6575367198827777,
+          "free_distance": 1.6575367198827777,
+          "passable": true
+        },
+        {
+          "index": 29,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 30,
+          "requested": 1.6575367198827635,
+          "free_distance": 1.6575367198827635,
+          "passable": true
+        },
+        {
+          "index": 31,
+          "requested": 1.657536719882767,
+          "free_distance": 1.657536719882767,
+          "passable": true
+        },
+        {
+          "index": 32,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 33,
+          "requested": 1.6575367198827746,
+          "free_distance": 1.6575367198827746,
+          "passable": true
+        },
+        {
+          "index": 34,
+          "requested": 1.657536719882766,
+          "free_distance": 1.657536719882766,
+          "passable": true
+        },
+        {
+          "index": 35,
+          "requested": 1.657536719882766,
+          "free_distance": 1.657536719882766,
+          "passable": true
+        },
+        {
+          "index": 36,
+          "requested": 1.657536719882766,
+          "free_distance": 1.657536719882766,
+          "passable": true
+        },
+        {
+          "index": 37,
+          "requested": 1.657536719882774,
+          "free_distance": 1.657536719882774,
+          "passable": true
+        },
+        {
+          "index": 38,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 39,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 40,
+          "requested": 1.657536719882767,
+          "free_distance": 1.657536719882767,
+          "passable": true
+        },
+        {
+          "index": 41,
+          "requested": 1.6575367198827728,
+          "free_distance": 1.6575367198827728,
+          "passable": true
+        },
+        {
+          "index": 42,
+          "requested": 1.6575367198827677,
+          "free_distance": 1.6575367198827677,
+          "passable": true
+        },
+        {
+          "index": 43,
+          "requested": 1.6575367198827649,
+          "free_distance": 1.6575367198827649,
+          "passable": true
+        },
+        {
+          "index": 44,
+          "requested": 1.6575367198827657,
+          "free_distance": 1.6575367198827657,
+          "passable": true
+        },
+        {
+          "index": 45,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 46,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 47,
+          "requested": 1.6575367198827649,
+          "free_distance": 1.6575367198827649,
+          "passable": true
+        },
+        {
+          "index": 48,
+          "requested": 1.6575367198827842,
+          "free_distance": 1.6575367198827842,
+          "passable": true
+        },
+        {
+          "index": 49,
+          "requested": 1.6575367198827653,
+          "free_distance": 1.6575367198827653,
+          "passable": true
+        },
+        {
+          "index": 50,
+          "requested": 1.6575367198827673,
+          "free_distance": 1.6575367198827673,
+          "passable": true
+        },
+        {
+          "index": 51,
+          "requested": 1.657536719882765,
+          "free_distance": 1.657536719882765,
+          "passable": true
+        },
+        {
+          "index": 52,
+          "requested": 1.657536719882767,
+          "free_distance": 1.657536719882767,
+          "passable": true
+        },
+        {
+          "index": 53,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 54,
+          "requested": 1.6575367198827673,
+          "free_distance": 1.6575367198827673,
+          "passable": true
+        },
+        {
+          "index": 55,
+          "requested": 1.6575367198827635,
+          "free_distance": 1.6575367198827635,
+          "passable": true
+        },
+        {
+          "index": 56,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 57,
+          "requested": 1.6575367198827828,
+          "free_distance": 1.6575367198827828,
+          "passable": true
+        },
+        {
+          "index": 58,
+          "requested": 1.6575367198827686,
+          "free_distance": 1.6575367198827686,
+          "passable": true
+        },
+        {
+          "index": 59,
+          "requested": 1.6575367198827635,
+          "free_distance": 1.6575367198827635,
+          "passable": true
+        },
+        {
+          "index": 60,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 61,
+          "requested": 1.657536719882765,
+          "free_distance": 1.657536719882765,
+          "passable": true
+        },
+        {
+          "index": 62,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 63,
+          "requested": 1.6575367198827655,
+          "free_distance": 1.6575367198827655,
+          "passable": true
+        },
+        {
+          "index": 64,
+          "requested": 1.6575367198827684,
+          "free_distance": 1.6575367198827684,
+          "passable": true
+        },
+        {
+          "index": 65,
+          "requested": 1.6575367198827662,
+          "free_distance": 1.6575367198827662,
+          "passable": true
+        },
+        {
+          "index": 66,
+          "requested": 1.6575367198827824,
+          "free_distance": 1.6575367198827824,
+          "passable": true
+        },
+        {
+          "index": 67,
+          "requested": 1.6575367198827649,
+          "free_distance": 1.6575367198827649,
+          "passable": true
+        },
+        {
+          "index": 68,
+          "requested": 1.6575367198827673,
+          "free_distance": 1.6575367198827673,
+          "passable": true
+        },
+        {
+          "index": 69,
+          "requested": 1.6575367198827669,
+          "free_distance": 1.6575367198827669,
+          "passable": true
+        },
+        {
+          "index": 70,
+          "requested": 1.6575367198827653,
+          "free_distance": 1.6575367198827653,
+          "passable": true
+        },
+        {
+          "index": 71,
+          "requested": 1.6575367198827708,
+          "free_distance": 1.6575367198827708,
+          "passable": true
+        }
+      ]
+    }
+  ],
+  "renderer_pose_roundtrip_pass": true,
+  "collision_tool": "splat-transform 3.0.0 (daf6338)",
+  "voxel_size": 0.12,
+  "scope": "Offline render and capsule path checks; not an autonomous Agent run"
+}
